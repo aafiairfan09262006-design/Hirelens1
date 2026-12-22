@@ -3,7 +3,7 @@
  * Backend base URL points at the local U29 server — change API if you proxy.
  */
 
-const API = 'http://127.0.0.1:8000';
+const API = 'https://hirelens1.ethiodeploy.app';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
